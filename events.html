@@ -1,0 +1,50 @@
+//An Event in JavaScript is an action or occurrence that happens in the browser and can be detected and handled using JavaScript.
+
+//In simple words, whenever a user clicks a button, types something, submits a form or moves the mouse, an event occurs.
+
+//JavaScript uses event handling to respond to these actions.
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="btn">click me</button>
+    <button id="btn1">click me</button>
+
+    <form id="myForm">
+        <input type = "text" placeholder ="type something" required>
+        <button type="submit">submit</button>
+    </form>
+
+    <script>
+
+        //mouse events
+
+        const button = document.getElementById('btn');
+        button.addEventListener('click', function(){
+            alert('button clicked once!');
+        });
+
+
+        document.getElementById('btn1').addEventListener('dblclick' , ()=>{
+            alert("button was double clicked!!");
+        });
+
+
+        //form events
+        document.getElementById('myForm').addEventListener('submit' , function(e){
+            e.preventDefault();
+            alert("form submitted!!");
+        });
+
+    </script>
+</body>
+</html>
+
+
+
